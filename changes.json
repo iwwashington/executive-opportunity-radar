@@ -1,1070 +1,6 @@
 {
-  "generated_at": "2026-12-11T03:34:58.739816+00:00",
+  "generated_at": "2026-12-12T03:26:49.109025+00:00",
   "events": [
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "removed_false_positive",
-      "job_id": "62e62841416b764c",
-      "source": "Bridge Partners",
-      "title": "CEO and Executive Director",
-      "organization": "Functions",
-      "url": "https://bridgepartnersllc.com/function/ceo/"
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "1c9c2526dd47f4f5",
-      "source": "BoardWalk Consulting",
-      "title": "Chief Executive Officer",
-      "organization": "Tahoe Community Foundation",
-      "changes": {
-        "posted_date": {
-          "from": "2026-10-01",
-          "to": "2026-10-03"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "4a559e8b34e0cffa",
-      "source": "BoardWalk Consulting",
-      "title": "President & CEO",
-      "organization": "One Hundred Miles",
-      "changes": {
-        "posted_date": {
-          "from": "2026-10-01",
-          "to": "2026-10-03"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "acf48ae0f359e233",
-      "source": "BoardWalk Consulting",
-      "title": "Executive Director",
-      "organization": "Florida Rights Restoration Coalition",
-      "changes": {
-        "posted_date": {
-          "from": "2026-09-01",
-          "to": "2026-09-03"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "b31f942adf5dca3b",
-      "source": "BoardWalk Consulting",
-      "title": "Executive Director",
-      "organization": "Gateway Early Childhood Alliance",
-      "changes": {
-        "posted_date": {
-          "from": "2026-09-01",
-          "to": "2026-09-03"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "e39688bc3548ed3e",
-      "source": "BoardWalk Consulting",
-      "title": "CEO",
-      "organization": "The Colorado Health Foundation",
-      "changes": {
-        "posted_date": {
-          "from": "2026-08-02",
-          "to": "2026-08-04"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "70879d341e410a6b",
-      "source": "BoardWalk Consulting",
-      "title": "Executive Director",
-      "organization": "Atlanta Ballet",
-      "changes": {
-        "posted_date": {
-          "from": "2026-05-04",
-          "to": "2026-05-06"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "reopened",
-      "job_id": "62e62841416b764c",
-      "source": "Bridge Partners",
-      "title": "CEO and Executive Director",
-      "organization": "Functions"
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "62e62841416b764c",
-      "source": "Bridge Partners",
-      "title": "CEO and Executive Director",
-      "organization": "Functions",
-      "changes": {
-        "status": {
-          "from": "closed",
-          "to": "open"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "9d9450d05842e801",
-      "source": "DSG Global",
-      "title": "Executive Director",
-      "organization": "AAPI Civic Engagement Fund",
-      "changes": {
-        "organization": {
-          "from": "Sigler Western Museum",
-          "to": "AAPI Civic Engagement Fund"
-        },
-        "location": {
-          "from": "Wickenburg, AZ",
-          "to": "Remote - United States"
-        },
-        "url": {
-          "from": "https://www.dsgco.com/search/23354-sigler-western-museum-executive-director/",
-          "to": "https://www.dsgco.com/search/23601-aapi-ed/"
-        },
-        "posted_date": {
-          "from": "2026-08-26",
-          "to": "2026-11-10"
-        },
-        "compensation_text": {
-          "from": "Compensation & Benefits Salary is competitive and commensurate with experience. The salary range for this role is $225,000-$250,000 and includes a comprehensive benefits package featuring employer-subsidized medical, dental, and vision coverage; a generous 403(b) retirem",
-          "to": "Compensation and Benefits Salary is competitive and commensurate with experience. The salary range for this role is $225,000 - $275,000 with a generous benefits package. Contact DSG | Koya has been exclusively retained for this engagement. Express interest in this role by fi"
-        },
-        "compensation_max": {
-          "from": 250000,
-          "to": 275000
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "8cbe95a1133c0bc5",
-      "source": "DSG Global",
-      "title": "President and CEO",
-      "organization": "American Board of Surgery (ABS)",
-      "changes": {
-        "organization": {
-          "from": "National Network to End Domestic Violence (NNEDV)",
-          "to": "American Board of Surgery (ABS)"
-        },
-        "location": {
-          "from": "Remote or Washington, DC",
-          "to": "Remote or Philadelphia, PA"
-        },
-        "url": {
-          "from": "https://www.dsgco.com/search/23584-nnedv-president-and-ceo/",
-          "to": "https://www.dsgco.com/search/23269-american-board-of-surgery-abs-president-and-ceo/"
-        },
-        "posted_date": {
-          "from": "2026-10-27",
-          "to": "2026-09-15"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "9d9450d05842e801",
-      "source": "DSG Global",
-      "title": "Executive Director",
-      "organization": "Documented",
-      "changes": {
-        "organization": {
-          "from": "Sigler Western Museum",
-          "to": "Documented"
-        },
-        "location": {
-          "from": "Wickenburg, AZ",
-          "to": "New York, NY"
-        },
-        "url": {
-          "from": "https://www.dsgco.com/search/23354-sigler-western-museum-executive-director/",
-          "to": "https://www.dsgco.com/search/23564-documented-executive-director/"
-        },
-        "posted_date": {
-          "from": "2026-08-26",
-          "to": "2026-10-28"
-        },
-        "compensation_text": {
-          "from": "Compensation & Benefits Salary is competitive and commensurate with experience. The salary range for this role is $225,000-$250,000 and includes a comprehensive benefits package featuring employer-subsidized medical, dental, and vision coverage; a generous 403(b) retirem",
-          "to": "Compensation and Benefits Salary is competitive and commensurate with experience. The salary range for this role is $225-250,000 with a generous benefits package. Contact DSG | Koya has been exclusively retained for this engagement, which is being"
-        },
-        "compensation_min": {
-          "from": 225000,
-          "to": 250000
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "ac8630d8b62bd70f",
-      "source": "DSG Global",
-      "title": "President & CEO",
-      "organization": "Eastern Illinois Foodbank",
-      "changes": {
-        "organization": {
-          "from": "Confidential Search",
-          "to": "Eastern Illinois Foodbank"
-        },
-        "location": {
-          "from": "New York City, NY",
-          "to": "Urbana, IL"
-        },
-        "url": {
-          "from": "https://www.dsgco.com/search/23577-confidential-search-president-and-ceo/",
-          "to": "https://www.dsgco.com/search/23619-eastern-illinois-foodbank-president-ceo/"
-        },
-        "posted_date": {
-          "from": "2026-11-03",
-          "to": "2026-11-30"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "reopened",
-      "job_id": "d4292837ee938bae",
-      "source": "DSG Global",
-      "title": "President",
-      "organization": "Endowment for Health"
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "d4292837ee938bae",
-      "source": "DSG Global",
-      "title": "President",
-      "organization": "Endowment for Health",
-      "changes": {
-        "organization": {
-          "from": "Trocaire College",
-          "to": "Endowment for Health"
-        },
-        "location": {
-          "from": "Buffalo, NY",
-          "to": "Concord, NH"
-        },
-        "url": {
-          "from": "https://www.dsgco.com/search/23302-trocaire-college-president/",
-          "to": "https://www.dsgco.com/search/23249-endowment-for-health-president/"
-        },
-        "posted_date": {
-          "from": "2026-08-10",
-          "to": "2026-09-28"
-        },
-        "compensation_text": {
-          "from": "Salary is competitive and commensurate with level of experience. The anticipated salary range for this role is $325,000 - $350,000, including executive compensation and a generous benefits package. This is an on-campus position. Nominations and inquiries can be directed",
-          "to": "Compensation and Benefits Salary is competitive and commensurate with experience. The salary range for this role is $275,000 - $300,000 with a generous benefits package. The exact salary that will be offered to the President will be determined based on a consideration of the"
-        },
-        "compensation_min": {
-          "from": 325000,
-          "to": 275000
-        },
-        "compensation_max": {
-          "from": 350000,
-          "to": 300000
-        },
-        "status": {
-          "from": "closed",
-          "to": "open"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "ac8630d8b62bd70f",
-      "source": "DSG Global",
-      "title": "President & CEO",
-      "organization": "Evanston Community Foundation",
-      "changes": {
-        "organization": {
-          "from": "Confidential Search",
-          "to": "Evanston Community Foundation"
-        },
-        "location": {
-          "from": "New York City, NY",
-          "to": "Evanston, IL"
-        },
-        "url": {
-          "from": "https://www.dsgco.com/search/23577-confidential-search-president-and-ceo/",
-          "to": "https://www.dsgco.com/search/23593-evanston-community-foundation-president-ceo/"
-        },
-        "posted_date": {
-          "from": "2026-11-03",
-          "to": "2026-11-23"
-        },
-        "compensation_text": {
-          "from": "Compensation and Benefits Salary is competitive and commensurate with experience. The salary range for this role is $195,000-$210,000 with a generous benefits package. Contact DSG | Koya has been exclusively retained for this engagement, which is being led by Trisha Sutris",
-          "to": "COMPENSATION & BENEFITS Evanston Community Foundation offers a competitive compensation package. The salary range for this role is $190,000-230,000, commensurate with experience, plus a benefits package. Relocation support is available for out-of-area candidates. CONTACT DSG | Koya has"
-        },
-        "compensation_min": {
-          "from": 195000,
-          "to": 190000
-        },
-        "compensation_max": {
-          "from": 210000,
-          "to": 230000
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "9d9450d05842e801",
-      "source": "DSG Global",
-      "title": "Executive Director",
-      "organization": "Hillwood Estate, Museum & Gardens",
-      "changes": {
-        "organization": {
-          "from": "Sigler Western Museum",
-          "to": "Hillwood Estate, Museum & Gardens"
-        },
-        "location": {
-          "from": "Wickenburg, AZ",
-          "to": "Washington, DC"
-        },
-        "url": {
-          "from": "https://www.dsgco.com/search/23354-sigler-western-museum-executive-director/",
-          "to": "https://www.dsgco.com/search/23105-hillwood-executive-director/"
-        },
-        "posted_date": {
-          "from": "2026-08-26",
-          "to": "2026-06-02"
-        },
-        "compensation_text": {
-          "from": "Compensation & Benefits Salary is competitive and commensurate with experience. The salary range for this role is $225,000-$250,000 and includes a comprehensive benefits package featuring employer-subsidized medical, dental, and vision coverage; a generous 403(b) retirem",
-          "to": "Compensation & Benefits Salary is competitive and commensurate with experience. The salary range for this role is $300,000 - $350,000 with a generous benefits package. Contact DSG | Koya has been exclusively retained for this engagement, which is being led by Naree Viner a"
-        },
-        "compensation_min": {
-          "from": 225000,
-          "to": 300000
-        },
-        "compensation_max": {
-          "from": 250000,
-          "to": 350000
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "9d9450d05842e801",
-      "source": "DSG Global",
-      "title": "Executive Director",
-      "organization": "Stonewall Columbus",
-      "changes": {
-        "organization": {
-          "from": "Sigler Western Museum",
-          "to": "Stonewall Columbus"
-        },
-        "location": {
-          "from": "Wickenburg, AZ",
-          "to": "Columbus, OH"
-        },
-        "url": {
-          "from": "https://www.dsgco.com/search/23354-sigler-western-museum-executive-director/",
-          "to": "https://www.dsgco.com/search/23450-stonewall-columbus-executive-director/"
-        },
-        "posted_date": {
-          "from": "2026-08-26",
-          "to": "2026-09-21"
-        },
-        "compensation_text": {
-          "from": "Compensation & Benefits Salary is competitive and commensurate with experience. The salary range for this role is $225,000-$250,000 and includes a comprehensive benefits package featuring employer-subsidized medical, dental, and vision coverage; a generous 403(b) retirem",
-          "to": "Compensation and Benefits The salary range for this position is $125,000 to $140,000, accompanied by a generous benefits package. Details will be provided to candidates selected to advance in the search process. Contact DSG"
-        },
-        "compensation_min": {
-          "from": 225000,
-          "to": 125000
-        },
-        "compensation_max": {
-          "from": 250000,
-          "to": 140000
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "9d9450d05842e801",
-      "source": "DSG Global",
-      "title": "Executive Director",
-      "organization": "The Doctors Clinic",
-      "changes": {
-        "organization": {
-          "from": "Sigler Western Museum",
-          "to": "The Doctors Clinic"
-        },
-        "location": {
-          "from": "Wickenburg, AZ",
-          "to": "Silverdale, WA"
-        },
-        "url": {
-          "from": "https://www.dsgco.com/search/23354-sigler-western-museum-executive-director/",
-          "to": "https://www.dsgco.com/search/23372-the-doctors-clinic-executive-director/"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "9d9450d05842e801",
-      "source": "DSG Global",
-      "title": "Executive Director",
-      "organization": "The Education Fund",
-      "changes": {
-        "organization": {
-          "from": "Sigler Western Museum",
-          "to": "The Education Fund"
-        },
-        "location": {
-          "from": "Wickenburg, AZ",
-          "to": "Miami, FL"
-        },
-        "url": {
-          "from": "https://www.dsgco.com/search/23354-sigler-western-museum-executive-director/",
-          "to": "https://www.dsgco.com/search/23059-the-education-fund-executive-director/"
-        },
-        "posted_date": {
-          "from": "2026-08-26",
-          "to": "2026-10-01"
-        },
-        "compensation_text": {
-          "from": "Compensation & Benefits Salary is competitive and commensurate with experience. The salary range for this role is $225,000-$250,000 and includes a comprehensive benefits package featuring employer-subsidized medical, dental, and vision coverage; a generous 403(b) retirem",
-          "to": "Compensation and Benefits The starting salary range for this position is $180,000 - $220,000, with additional bonus potential. If the Executive Director succeeds the President, the salary will increase commensurate with the responsi"
-        },
-        "compensation_min": {
-          "from": 225000,
-          "to": 180000
-        },
-        "compensation_max": {
-          "from": 250000,
-          "to": 220000
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "closed",
-      "job_id": "6d2efc11ac38fb2f",
-      "source": "DSG Global",
-      "title": "Executive Director for Housing and Residence Life",
-      "organization": "North Carolina A&T State University"
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "closed",
-      "job_id": "64ee69a30199e1a8",
-      "source": "DSG Global",
-      "title": "CEO",
-      "organization": "For Inspiration and Recognition of Science and Technology (FIRST)"
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "bdb4fab450cecd43",
-      "source": "Kittleman Associates",
-      "title": "President and CEO",
-      "organization": "Gettysburg Foundation",
-      "changes": {
-        "organization": {
-          "from": "Mid-Ohio Food Collective",
-          "to": "Gettysburg Foundation"
-        },
-        "location": {
-          "from": "Grove City, OH, United States",
-          "to": "Gettysburg, PA, United States"
-        },
-        "url": {
-          "from": "https://www.kittlemansearch.com/opportunities/president-ceo-mid-ohio-food-collective",
-          "to": "https://www.kittlemansearch.com/opportunities/president-chief-executive-officer-gettysburg-foundation"
-        },
-        "posted_date": {
-          "from": "2026-09-10",
-          "to": "2026-10-01"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "bdb4fab450cecd43",
-      "source": "Kittleman Associates",
-      "title": "President and CEO",
-      "organization": "Viability, Inc.",
-      "changes": {
-        "organization": {
-          "from": "Mid-Ohio Food Collective",
-          "to": "Viability, Inc."
-        },
-        "location": {
-          "from": "Grove City, OH, United States",
-          "to": "Springfield, MA, United States"
-        },
-        "url": {
-          "from": "https://www.kittlemansearch.com/opportunities/president-ceo-mid-ohio-food-collective",
-          "to": "https://www.kittlemansearch.com/opportunities/president-ceo-viability"
-        },
-        "posted_date": {
-          "from": "2026-09-10",
-          "to": "2026-09-16"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "closed",
-      "job_id": "5adea7655741d201",
-      "source": "Kittleman Associates",
-      "title": "Executive Director",
-      "organization": "Colorado Disability Funding Authority"
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "reopened",
-      "job_id": "6f9a7dec04efa8ce",
-      "source": "WittKieffer",
-      "title": "Chief Executive Officer",
-      "organization": "More Info"
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "6f9a7dec04efa8ce",
-      "source": "WittKieffer",
-      "title": "Chief Executive Officer",
-      "organization": "More Info",
-      "changes": {
-        "organization": {
-          "from": "Quality Matters",
-          "to": "More Info"
-        },
-        "location": {
-          "from": "Annapolis, Maryland",
-          "to": "Houston, Texas"
-        },
-        "url": {
-          "from": "https://www.wittkieffer.com/search-open-positions/",
-          "to": "https://www.wittkieffer.com/positions/a1wun000002o9lxmak"
-        },
-        "status": {
-          "from": "closed",
-          "to": "open"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "new",
-      "job_id": "8106085970376874",
-      "source": "WittKieffer",
-      "title": "Chief Executive Officer ProHealth Care, Inc. Waukesha, Wisconsin",
-      "organization": "United States ProHealth Care seeks a dynamic, accomplished healthcare executive to serve as its next President and Chief Executive Officer. Based in Waukesha, Wisconsin, and serving communities across the greater Milwaukee region, ProHealth Care is one of the state’s most respected health systems, recognized for its clinical excellence, financial strength, innovation, and commitment to the communities it […] More Info"
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "new",
-      "job_id": "d3a78c010005a2e9",
-      "source": "WittKieffer",
-      "title": "Chief Executive Officer The Eye & Ear Foundation of Pittsburgh Pittsburgh, Pennsylvania",
-      "organization": "United States The Eye & Ear Foundation will soon be launching a national search for its next Chief Executive Officer. Additional information and a comprehensive leadership profile are forthcoming. Please check back for updates. More Info"
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "9dca65d0017a1d9e",
-      "source": "WittKieffer",
-      "title": "President and Chief Executive Officer CHRISTUS Health Irving, Texas",
-      "organization": "United States WittKieffer is leading the search for the next President and Chief Executive Officer of CHRISTUS Health Plan. CHRISTUS Health Plan is the provider-sponsored health insurance division of CHRISTUS Health, one of the nation’s largest Catholic, not-for-profit health systems. The health plan serves members across Texas, Louisiana, and New Mexico through a diverse portfolio that includes […] More Info",
-      "changes": {
-        "location": {
-          "from": "Lawrence, Kansas",
-          "to": "Houston, Texas"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "167ecaf7099b8e51",
-      "source": "WittKieffer",
-      "title": "Executive Director Kim Institute for AI Innovation in Healthcare at UConn Health UConn Health Farmington, Connecticut",
-      "organization": "United States UConn Health seeks a visionary, entrepreneurial and collaborative leader to serve as the founding Executive Director of the Kim Institute for AI Innovation. This is a rare opportunity to build a first-of-its-kind institute at Connecticut’s only public academic medical center. Reporting directly to the UConn Health Chief Executive Officer, the Executive Director will turn UConn […] More Info",
-      "changes": {
-        "location": {
-          "from": "Lawrence, Kansas",
-          "to": "Houston, Texas"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "reopened",
-      "job_id": "6f9a7dec04efa8ce",
-      "source": "WittKieffer",
-      "title": "Chief Executive Officer",
-      "organization": "ProHealth Care, Inc."
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "6f9a7dec04efa8ce",
-      "source": "WittKieffer",
-      "title": "Chief Executive Officer",
-      "organization": "ProHealth Care, Inc.",
-      "changes": {
-        "organization": {
-          "from": "Quality Matters",
-          "to": "ProHealth Care, Inc."
-        },
-        "location": {
-          "from": "Annapolis, Maryland",
-          "to": "Waukesha, Wisconsin"
-        },
-        "status": {
-          "from": "closed",
-          "to": "open"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "reopened",
-      "job_id": "6f9a7dec04efa8ce",
-      "source": "WittKieffer",
-      "title": "Chief Executive Officer",
-      "organization": "The Eye & Ear Foundation of Pittsburgh"
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "6f9a7dec04efa8ce",
-      "source": "WittKieffer",
-      "title": "Chief Executive Officer",
-      "organization": "The Eye & Ear Foundation of Pittsburgh",
-      "changes": {
-        "organization": {
-          "from": "Quality Matters",
-          "to": "The Eye & Ear Foundation of Pittsburgh"
-        },
-        "location": {
-          "from": "Annapolis, Maryland",
-          "to": "Pittsburgh, Pennsylvania"
-        },
-        "status": {
-          "from": "closed",
-          "to": "open"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "closed",
-      "job_id": "4c0e511f1cff3c0e",
-      "source": "LeaderFit",
-      "title": "Chief Executive Officer",
-      "organization": "Sixth & I"
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "dc33d30ecc1362e5",
-      "source": "NPAG",
-      "title": "Executive Director",
-      "organization": "Climate Resilience Funder Collaborative",
-      "changes": {
-        "organization": {
-          "from": "Sobrato Early Academic Language (SEAL)",
-          "to": "Climate Resilience Funder Collaborative"
-        },
-        "location": {
-          "from": "Remote (within U.S., California preferred)",
-          "to": "Remote"
-        },
-        "url": {
-          "from": "https://www.npag.com/seal-ed",
-          "to": "https://www.npag.com/crfc-ed"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "dc33d30ecc1362e5",
-      "source": "NPAG",
-      "title": "Executive Director",
-      "organization": "HealthQ",
-      "changes": {
-        "organization": {
-          "from": "Sobrato Early Academic Language (SEAL)",
-          "to": "HealthQ"
-        },
-        "location": {
-          "from": "Remote (within U.S., California preferred)",
-          "to": "Location not listed"
-        },
-        "url": {
-          "from": "https://www.npag.com/seal-ed",
-          "to": "https://www.npag.com/hq-ed"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "667625faad058369",
-      "source": "Development Guild",
-      "title": "Executive Director",
-      "organization": "The American Museum of Fly Fishing",
-      "changes": {
-        "organization": {
-          "from": "Mindhaven",
-          "to": "The American Museum of Fly Fishing"
-        },
-        "location": {
-          "from": "Colchester, VT",
-          "to": "Manchester, VT"
-        },
-        "url": {
-          "from": "https://www.developmentguild.com/current-searches/executive-director-at-mindhaven/",
-          "to": "https://www.developmentguild.com/current-searches/executive-director-at-american-museum-of-fly-fishing/"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "667625faad058369",
-      "source": "Development Guild",
-      "title": "Executive Director",
-      "organization": "Mindhaven",
-      "changes": {
-        "location": {
-          "from": "Colchester, VT",
-          "to": "Manchester, VT"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "ad852aae8f10f876",
-      "source": "McCormack + Kristel",
-      "title": "Chief Executive Officer",
-      "organization": "Aids Foundation Chicago President And Ceo",
-      "changes": {
-        "organization": {
-          "from": "Independent Film And Television Alliance President And Ceo",
-          "to": "Aids Foundation Chicago President And Ceo"
-        },
-        "url": {
-          "from": "https://www.mccormackkristel.com/current-searches/independent-film-and-television-alliance-president-and-ceo",
-          "to": "https://www.mccormackkristel.com/current-searches/aids-foundation-chicago-president-and-ceo"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "ad852aae8f10f876",
-      "source": "McCormack + Kristel",
-      "title": "Chief Executive Officer",
-      "organization": "Resource Center Ceo",
-      "changes": {
-        "organization": {
-          "from": "Independent Film And Television Alliance President And Ceo",
-          "to": "Resource Center Ceo"
-        },
-        "url": {
-          "from": "https://www.mccormackkristel.com/current-searches/independent-film-and-television-alliance-president-and-ceo",
-          "to": "https://www.mccormackkristel.com/current-searches/resource-center-ceo"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "d064407ce2739769",
-      "source": "Arts Consulting Group",
-      "title": "Executive Director",
-      "organization": "Heidi Duckler Dance",
-      "changes": {
-        "organization": {
-          "from": "Riverrun International Film Festival",
-          "to": "Heidi Duckler Dance"
-        },
-        "url": {
-          "from": "https://artsconsulting.com/opensearches/riverrun-international-film-festival-seeks-executive-director/",
-          "to": "https://artsconsulting.com/opensearches/heidi-duckler-dance-seeks-executive-director/"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "reopened",
-      "job_id": "960b70cdf38a6974",
-      "source": "FaithSearch Partners",
-      "title": "President",
-      "organization": "Organization confidential"
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "960b70cdf38a6974",
-      "source": "FaithSearch Partners",
-      "title": "President",
-      "organization": "Organization confidential",
-      "changes": {
-        "url": {
-          "from": "https://faithsearchpartners.com/news/faithsearch-launches-president-search-for-university-of-toccoa-falls/",
-          "to": "https://faithsearchpartners.com/news/faithsearch-launches-president-search-for-houston-christian-university/"
-        },
-        "status": {
-          "from": "closed",
-          "to": "open"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "reopened",
-      "job_id": "4453eccfdc3fa3a3",
-      "source": "FaithSearch Partners",
-      "title": "CEO",
-      "organization": "Hope Rises International"
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "4453eccfdc3fa3a3",
-      "source": "FaithSearch Partners",
-      "title": "CEO",
-      "organization": "Hope Rises International",
-      "changes": {
-        "status": {
-          "from": "closed",
-          "to": "open"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "reopened",
-      "job_id": "d096dd70724b642b",
-      "source": "FaithSearch Partners",
-      "title": "Executive Director",
-      "organization": "California Senior Living Ministry"
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "d096dd70724b642b",
-      "source": "FaithSearch Partners",
-      "title": "Executive Director",
-      "organization": "California Senior Living Ministry",
-      "changes": {
-        "status": {
-          "from": "closed",
-          "to": "open"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "d8fd633139f36e90",
-      "source": "AGB Search",
-      "title": "President",
-      "organization": "Quinsigamond Community College",
-      "changes": {
-        "organization": {
-          "from": "De Anza College",
-          "to": "Quinsigamond Community College"
-        },
-        "location": {
-          "from": "California",
-          "to": "Massachusetts"
-        },
-        "url": {
-          "from": "https://www.agbsearch.com/searches/president-de-anza-college",
-          "to": "https://www.agbsearch.com/searches/president-quinsigamond-community-college"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "d8fd633139f36e90",
-      "source": "AGB Search",
-      "title": "President",
-      "organization": "Keene State College",
-      "changes": {
-        "organization": {
-          "from": "De Anza College",
-          "to": "Keene State College"
-        },
-        "location": {
-          "from": "California",
-          "to": "New Hampshire"
-        },
-        "url": {
-          "from": "https://www.agbsearch.com/searches/president-de-anza-college",
-          "to": "https://www.agbsearch.com/searches/president-keene-state-college"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "781dce5164d4ab71",
-      "source": "Carney Sandoe",
-      "title": "Head of School",
-      "organization": "Groton School",
-      "changes": {
-        "organization": {
-          "from": "Weber School",
-          "to": "Groton School"
-        },
-        "location": {
-          "from": "GA – Atlanta",
-          "to": "MA – Groton"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "781dce5164d4ab71",
-      "source": "Carney Sandoe",
-      "title": "Head of School",
-      "organization": "Learning Prep School",
-      "changes": {
-        "organization": {
-          "from": "Weber School",
-          "to": "Learning Prep School"
-        },
-        "location": {
-          "from": "GA – Atlanta",
-          "to": "MA – West Newton"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "781dce5164d4ab71",
-      "source": "Carney Sandoe",
-      "title": "Head of School",
-      "organization": "Polytechnic School",
-      "changes": {
-        "organization": {
-          "from": "Weber School",
-          "to": "Polytechnic School"
-        },
-        "location": {
-          "from": "GA – Atlanta",
-          "to": "CA – Pasadena"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "781dce5164d4ab71",
-      "source": "Carney Sandoe",
-      "title": "Head of School",
-      "organization": "Putnam Indian Field School",
-      "changes": {
-        "organization": {
-          "from": "Weber School",
-          "to": "Putnam Indian Field School"
-        },
-        "location": {
-          "from": "GA – Atlanta",
-          "to": "CT – Greenwich"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "781dce5164d4ab71",
-      "source": "Carney Sandoe",
-      "title": "Head of School",
-      "organization": "St. Margaret's Episcopal School",
-      "changes": {
-        "organization": {
-          "from": "Weber School",
-          "to": "St. Margaret's Episcopal School"
-        },
-        "location": {
-          "from": "GA – Atlanta",
-          "to": "CA – San Juan Capistrano"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "781dce5164d4ab71",
-      "source": "Carney Sandoe",
-      "title": "Head of School",
-      "organization": "The Wesley School",
-      "changes": {
-        "organization": {
-          "from": "Weber School",
-          "to": "The Wesley School"
-        },
-        "location": {
-          "from": "GA – Atlanta",
-          "to": "CA – North Hollywood"
-        }
-      }
-    },
-    {
-      "at": "2026-12-02T08:02:56.383249+00:00",
-      "type": "updated",
-      "job_id": "781dce5164d4ab71",
-      "source": "Carney Sandoe",
-      "title": "Head of School",
-      "organization": "The Willows Community School",
-      "changes": {
-        "organization": {
-          "from": "Weber School",
-          "to": "The Willows Community School"
-        },
-        "location": {
-          "from": "GA – Atlanta",
-          "to": "CA – Culver City"
-        }
-      }
-    },
-    {
-      "at": "2026-12-03T12:41:10.500670+00:00",
-      "type": "removed_false_positive",
-      "job_id": "4453eccfdc3fa3a3",
-      "source": "FaithSearch Partners",
-      "title": "CEO",
-      "organization": "Hope Rises International",
-      "url": "https://faithsearchpartners.com/news/hope-rises-international-seeks-next-ceo/"
-    },
     {
       "at": "2026-12-03T12:41:10.500670+00:00",
       "type": "removed_false_positive",
@@ -8377,6 +7313,1158 @@
           "to": "GA – Atlanta"
         }
       }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "removed_false_positive",
+      "job_id": "4453eccfdc3fa3a3",
+      "source": "FaithSearch Partners",
+      "title": "CEO",
+      "organization": "Hope Rises International",
+      "url": "https://faithsearchpartners.com/news/hope-rises-international-seeks-next-ceo/"
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "removed_false_positive",
+      "job_id": "d096dd70724b642b",
+      "source": "FaithSearch Partners",
+      "title": "Executive Director",
+      "organization": "California Senior Living Ministry",
+      "url": "https://faithsearchpartners.com/news/california-senior-living-ministry-seeks-executive-director/"
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "removed_false_positive",
+      "job_id": "960b70cdf38a6974",
+      "source": "FaithSearch Partners",
+      "title": "President",
+      "organization": "Organization confidential",
+      "url": "https://faithsearchpartners.com/news/faithsearch-launches-president-search-for-houston-christian-university/"
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "removed_false_positive",
+      "job_id": "62e62841416b764c",
+      "source": "Bridge Partners",
+      "title": "CEO and Executive Director",
+      "organization": "Functions",
+      "url": "https://bridgepartnersllc.com/function/ceo/"
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "1c9c2526dd47f4f5",
+      "source": "BoardWalk Consulting",
+      "title": "Chief Executive Officer",
+      "organization": "Tahoe Community Foundation",
+      "changes": {
+        "posted_date": {
+          "from": "2026-10-12",
+          "to": "2026-10-13"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "4a559e8b34e0cffa",
+      "source": "BoardWalk Consulting",
+      "title": "President & CEO",
+      "organization": "One Hundred Miles",
+      "changes": {
+        "posted_date": {
+          "from": "2026-10-12",
+          "to": "2026-10-13"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "acf48ae0f359e233",
+      "source": "BoardWalk Consulting",
+      "title": "Executive Director",
+      "organization": "Florida Rights Restoration Coalition",
+      "changes": {
+        "posted_date": {
+          "from": "2026-09-12",
+          "to": "2026-09-13"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "b31f942adf5dca3b",
+      "source": "BoardWalk Consulting",
+      "title": "Executive Director",
+      "organization": "Gateway Early Childhood Alliance",
+      "changes": {
+        "posted_date": {
+          "from": "2026-09-12",
+          "to": "2026-08-14"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "e39688bc3548ed3e",
+      "source": "BoardWalk Consulting",
+      "title": "CEO",
+      "organization": "The Colorado Health Foundation",
+      "changes": {
+        "posted_date": {
+          "from": "2026-08-13",
+          "to": "2026-08-14"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "70879d341e410a6b",
+      "source": "BoardWalk Consulting",
+      "title": "Executive Director",
+      "organization": "Atlanta Ballet",
+      "changes": {
+        "posted_date": {
+          "from": "2026-05-15",
+          "to": "2026-05-16"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "reopened",
+      "job_id": "62e62841416b764c",
+      "source": "Bridge Partners",
+      "title": "CEO and Executive Director",
+      "organization": "Functions"
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "62e62841416b764c",
+      "source": "Bridge Partners",
+      "title": "CEO and Executive Director",
+      "organization": "Functions",
+      "changes": {
+        "status": {
+          "from": "closed",
+          "to": "open"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "9d9450d05842e801",
+      "source": "DSG Global",
+      "title": "Executive Director",
+      "organization": "AAPI Civic Engagement Fund",
+      "changes": {
+        "organization": {
+          "from": "National Museum of Women in the Arts",
+          "to": "AAPI Civic Engagement Fund"
+        },
+        "location": {
+          "from": "Washington, DC",
+          "to": "Remote - United States"
+        },
+        "url": {
+          "from": "https://www.dsgco.com/search/23346-national-museum-of-women-in-the-arts-executive-director/",
+          "to": "https://www.dsgco.com/search/23601-aapi-ed/"
+        },
+        "posted_date": {
+          "from": "2026-10-21",
+          "to": "2026-11-10"
+        },
+        "compensation_text": {
+          "from": "Compensation and Benefits The compensation range for this role is $400,000 - $450,000, commensurate with experience and accomplishments plus attractive benefits. Contact DSG | Koya has been exclusively retained for this engag",
+          "to": "Compensation and Benefits Salary is competitive and commensurate with experience. The salary range for this role is $225,000 - $275,000 with a generous benefits package. Contact DSG | Koya has been exclusively retained for this engagement. Express interest in this role by fi"
+        },
+        "compensation_min": {
+          "from": 400000,
+          "to": 225000
+        },
+        "compensation_max": {
+          "from": 450000,
+          "to": 275000
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "8cbe95a1133c0bc5",
+      "source": "DSG Global",
+      "title": "President and CEO",
+      "organization": "American Board of Surgery (ABS)",
+      "changes": {
+        "organization": {
+          "from": "National Network to End Domestic Violence (NNEDV)",
+          "to": "American Board of Surgery (ABS)"
+        },
+        "location": {
+          "from": "Remote or Washington, DC",
+          "to": "Remote or Philadelphia, PA"
+        },
+        "url": {
+          "from": "https://www.dsgco.com/search/23584-nnedv-president-and-ceo/",
+          "to": "https://www.dsgco.com/search/23269-american-board-of-surgery-abs-president-and-ceo/"
+        },
+        "posted_date": {
+          "from": "2026-10-27",
+          "to": "2026-09-15"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "9d9450d05842e801",
+      "source": "DSG Global",
+      "title": "Executive Director",
+      "organization": "Chicago Bungalow Association",
+      "changes": {
+        "organization": {
+          "from": "National Museum of Women in the Arts",
+          "to": "Chicago Bungalow Association"
+        },
+        "location": {
+          "from": "Washington, DC",
+          "to": "Chicago, IL"
+        },
+        "url": {
+          "from": "https://www.dsgco.com/search/23346-national-museum-of-women-in-the-arts-executive-director/",
+          "to": "https://www.dsgco.com/search/23661-chicago-bungalow-association-executive-director/"
+        },
+        "posted_date": {
+          "from": "2026-10-21",
+          "to": "2026-12-09"
+        },
+        "compensation_text": {
+          "from": "Compensation and Benefits The compensation range for this role is $400,000 - $450,000, commensurate with experience and accomplishments plus attractive benefits. Contact DSG | Koya has been exclusively retained for this engag",
+          "to": "Compensation and Benefits Salary is competitive and commensurate with experience. The salary range for this role is $175,000- $200,000 with a generous benefits package. This is a hybrid role with the expectation that staff are in the office 3 days per week. Contact DSG | Ko"
+        },
+        "compensation_min": {
+          "from": 400000,
+          "to": 175000
+        },
+        "compensation_max": {
+          "from": 450000,
+          "to": 200000
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "9d9450d05842e801",
+      "source": "DSG Global",
+      "title": "Executive Director",
+      "organization": "Documented",
+      "changes": {
+        "organization": {
+          "from": "National Museum of Women in the Arts",
+          "to": "Documented"
+        },
+        "location": {
+          "from": "Washington, DC",
+          "to": "New York, NY"
+        },
+        "url": {
+          "from": "https://www.dsgco.com/search/23346-national-museum-of-women-in-the-arts-executive-director/",
+          "to": "https://www.dsgco.com/search/23564-documented-executive-director/"
+        },
+        "posted_date": {
+          "from": "2026-10-21",
+          "to": "2026-10-28"
+        },
+        "compensation_text": {
+          "from": "Compensation and Benefits The compensation range for this role is $400,000 - $450,000, commensurate with experience and accomplishments plus attractive benefits. Contact DSG | Koya has been exclusively retained for this engag",
+          "to": "Compensation and Benefits Salary is competitive and commensurate with experience. The salary range for this role is $225-250,000 with a generous benefits package. Contact DSG | Koya has been exclusively retained for this engagement, which is being"
+        },
+        "compensation_min": {
+          "from": 400000,
+          "to": 250000
+        },
+        "compensation_max": {
+          "from": 450000,
+          "to": 250000
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "ac8630d8b62bd70f",
+      "source": "DSG Global",
+      "title": "President & CEO",
+      "organization": "Eastern Illinois Foodbank",
+      "changes": {
+        "title": {
+          "from": "President/CEO",
+          "to": "President & CEO"
+        },
+        "organization": {
+          "from": "New Commonwealth Fund",
+          "to": "Eastern Illinois Foodbank"
+        },
+        "location": {
+          "from": "Boston, MA",
+          "to": "Urbana, IL"
+        },
+        "url": {
+          "from": "https://www.dsgco.com/search/23489-new-commonwealth-fund-presidentceo/",
+          "to": "https://www.dsgco.com/search/23619-eastern-illinois-foodbank-president-ceo/"
+        },
+        "posted_date": {
+          "from": "2026-12-09",
+          "to": "2026-11-30"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "d4292837ee938bae",
+      "source": "DSG Global",
+      "title": "President",
+      "organization": "Endowment for Health",
+      "changes": {
+        "organization": {
+          "from": "National Civic League",
+          "to": "Endowment for Health"
+        },
+        "location": {
+          "from": "Denver, CO",
+          "to": "Concord, NH"
+        },
+        "url": {
+          "from": "https://www.dsgco.com/search/23600-national-civic-league-president/",
+          "to": "https://www.dsgco.com/search/23249-endowment-for-health-president/"
+        },
+        "posted_date": {
+          "from": "2026-11-02",
+          "to": "2026-09-28"
+        },
+        "compensation_text": {
+          "from": "Compensation, Benefits, and Location The anticipated annual base salary for this position is $175,000 - $225,000, commensurate with experience and qualifications and subject to final approval. The National Civic League offers a benefits package that ha",
+          "to": "Compensation and Benefits Salary is competitive and commensurate with experience. The salary range for this role is $275,000 - $300,000 with a generous benefits package. The exact salary that will be offered to the President will be determined based on a consideration of the"
+        },
+        "compensation_min": {
+          "from": 175000,
+          "to": 275000
+        },
+        "compensation_max": {
+          "from": 225000,
+          "to": 300000
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "ac8630d8b62bd70f",
+      "source": "DSG Global",
+      "title": "President & CEO",
+      "organization": "Evanston Community Foundation",
+      "changes": {
+        "title": {
+          "from": "President/CEO",
+          "to": "President & CEO"
+        },
+        "organization": {
+          "from": "New Commonwealth Fund",
+          "to": "Evanston Community Foundation"
+        },
+        "location": {
+          "from": "Boston, MA",
+          "to": "Evanston, IL"
+        },
+        "url": {
+          "from": "https://www.dsgco.com/search/23489-new-commonwealth-fund-presidentceo/",
+          "to": "https://www.dsgco.com/search/23593-evanston-community-foundation-president-ceo/"
+        },
+        "posted_date": {
+          "from": "2026-12-09",
+          "to": "2026-11-23"
+        },
+        "compensation_text": {
+          "from": "Compensation & Benefits Salary is competitive and commensurate with experience. The total compensation range for this role is $275,000 - $325,000 with a generous benefits package. Contact DSG | Koya has been exclusively retained for this engagement, which is being led by Kim Dukes, Tr",
+          "to": "COMPENSATION & BENEFITS Evanston Community Foundation offers a competitive compensation package. The salary range for this role is $190,000-230,000, commensurate with experience, plus a benefits package. Relocation support is available for out-of-area candidates. CONTACT DSG | Koya has"
+        },
+        "compensation_min": {
+          "from": 275000,
+          "to": 190000
+        },
+        "compensation_max": {
+          "from": 325000,
+          "to": 230000
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "9d9450d05842e801",
+      "source": "DSG Global",
+      "title": "Executive Director",
+      "organization": "Evanston Public Library",
+      "changes": {
+        "organization": {
+          "from": "National Museum of Women in the Arts",
+          "to": "Evanston Public Library"
+        },
+        "location": {
+          "from": "Washington, DC",
+          "to": "Evanston, IL"
+        },
+        "url": {
+          "from": "https://www.dsgco.com/search/23346-national-museum-of-women-in-the-arts-executive-director/",
+          "to": "https://www.dsgco.com/search/23551-evanston-public-library-executive-director/"
+        },
+        "posted_date": {
+          "from": "2026-10-21",
+          "to": "2026-10-22"
+        },
+        "compensation_text": {
+          "from": "Compensation and Benefits The compensation range for this role is $400,000 - $450,000, commensurate with experience and accomplishments plus attractive benefits. Contact DSG | Koya has been exclusively retained for this engag",
+          "to": "Compensation and Benefits Salary is competitive and commensurate with experience. The salary range for this role is $155,507 to $233,261 and commensurate with prior experience. In addition, a comprehensive benefits package will be included in the ultimate offer for the identi"
+        },
+        "compensation_min": {
+          "from": 400000,
+          "to": 155507
+        },
+        "compensation_max": {
+          "from": 450000,
+          "to": 233261
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "reopened",
+      "job_id": "b8e982953accafdb",
+      "source": "DSG Global",
+      "title": "Chief Executive Officer",
+      "organization": "Health Federation of Philadelphia"
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "b8e982953accafdb",
+      "source": "DSG Global",
+      "title": "Chief Executive Officer",
+      "organization": "Health Federation of Philadelphia",
+      "changes": {
+        "organization": {
+          "from": "La Clinica de La Raza",
+          "to": "Health Federation of Philadelphia"
+        },
+        "location": {
+          "from": "Oakland, CA",
+          "to": "Philadelphia, PA"
+        },
+        "url": {
+          "from": "https://www.dsgco.com/search/21682-la-clinica-de-la-raza-chief-executive-officer/",
+          "to": "https://www.dsgco.com/search/23240-health-federation-of-philadelphia-chief-executive-officer/"
+        },
+        "posted_date": {
+          "from": "2025-12-11",
+          "to": "2026-09-02"
+        },
+        "compensation_text": {
+          "from": "salary range for this position is $425,000 - $495,000, with a generous benefits package and bonus potential. Actual pay for the finalist candidate will be adjusted based on various factors, inc",
+          "to": "Compensation and Benefits Salary is competitive and commensurate with experience. The salary range for this role is $305,000 - $345,000 with a generous benefits package. The exact salary that will be offered to the CEO will be determined based on a consideration of the succe"
+        },
+        "compensation_min": {
+          "from": 425000,
+          "to": 305000
+        },
+        "compensation_max": {
+          "from": 495000,
+          "to": 345000
+        },
+        "status": {
+          "from": "closed",
+          "to": "open"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "d4292837ee938bae",
+      "source": "DSG Global",
+      "title": "President",
+      "organization": "Highline College",
+      "changes": {
+        "organization": {
+          "from": "National Civic League",
+          "to": "Highline College"
+        },
+        "location": {
+          "from": "Denver, CO",
+          "to": "Des Moines, WA"
+        },
+        "url": {
+          "from": "https://www.dsgco.com/search/23600-national-civic-league-president/",
+          "to": "https://www.dsgco.com/search/23231-highline-college-president/"
+        },
+        "posted_date": {
+          "from": "2026-11-02",
+          "to": "2026-06-29"
+        },
+        "compensation_text": {
+          "from": "Compensation, Benefits, and Location The anticipated annual base salary for this position is $175,000 - $225,000, commensurate with experience and qualifications and subject to final approval. The National Civic League offers a benefits package that ha",
+          "to": "Salary is competitive and commensurate with experience. The anticipated salary range for this role is $300,000-$320,000 and includes a generous benefits package . This is an on-campus position. Pave a path to positive impact Partner with Us Active Searches Ex"
+        },
+        "compensation_min": {
+          "from": 175000,
+          "to": 300000
+        },
+        "compensation_max": {
+          "from": 225000,
+          "to": 320000
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "9d9450d05842e801",
+      "source": "DSG Global",
+      "title": "Executive Director",
+      "organization": "Hillwood Estate, Museum & Gardens",
+      "changes": {
+        "organization": {
+          "from": "National Museum of Women in the Arts",
+          "to": "Hillwood Estate, Museum & Gardens"
+        },
+        "url": {
+          "from": "https://www.dsgco.com/search/23346-national-museum-of-women-in-the-arts-executive-director/",
+          "to": "https://www.dsgco.com/search/23105-hillwood-executive-director/"
+        },
+        "posted_date": {
+          "from": "2026-10-21",
+          "to": "2026-06-02"
+        },
+        "compensation_text": {
+          "from": "Compensation and Benefits The compensation range for this role is $400,000 - $450,000, commensurate with experience and accomplishments plus attractive benefits. Contact DSG | Koya has been exclusively retained for this engag",
+          "to": "Compensation & Benefits Salary is competitive and commensurate with experience. The salary range for this role is $300,000 - $350,000 with a generous benefits package. Contact DSG | Koya has been exclusively retained for this engagement, which is being led by Naree Viner a"
+        },
+        "compensation_min": {
+          "from": 400000,
+          "to": 300000
+        },
+        "compensation_max": {
+          "from": 450000,
+          "to": 350000
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "closed",
+      "job_id": "64ee69a30199e1a8",
+      "source": "DSG Global",
+      "title": "CEO",
+      "organization": "For Inspiration and Recognition of Science and Technology (FIRST)"
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "766824cd3355be64",
+      "source": "Kittleman Associates",
+      "title": "President & Chief Executive Officer",
+      "organization": "Brackenridge Park Conservancy",
+      "changes": {
+        "organization": {
+          "from": "Community Foundation of the Chattahoochee Valley",
+          "to": "Brackenridge Park Conservancy"
+        },
+        "location": {
+          "from": "Columbus, Georgia, United States",
+          "to": "San Antonio, TX, United States"
+        },
+        "url": {
+          "from": "https://www.kittlemansearch.com/opportunities/community-foundation-of-the-chattahoochee-valley",
+          "to": "https://www.kittlemansearch.com/opportunities/chief-executive-officer-brackenridge-park-conservancy"
+        },
+        "posted_date": {
+          "from": "2026-11-30",
+          "to": "2026-12-11"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "new",
+      "job_id": "132407a78781564b",
+      "source": "Kittleman Associates",
+      "title": "Chief Executive Officer",
+      "organization": "Juvenile Protective Association"
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "bdb4fab450cecd43",
+      "source": "Kittleman Associates",
+      "title": "President and CEO",
+      "organization": "Gettysburg Foundation",
+      "changes": {
+        "organization": {
+          "from": "Mid-Ohio Food Collective",
+          "to": "Gettysburg Foundation"
+        },
+        "location": {
+          "from": "Grove City, OH, United States",
+          "to": "Gettysburg, PA, United States"
+        },
+        "url": {
+          "from": "https://www.kittlemansearch.com/opportunities/president-ceo-mid-ohio-food-collective",
+          "to": "https://www.kittlemansearch.com/opportunities/president-chief-executive-officer-gettysburg-foundation"
+        },
+        "posted_date": {
+          "from": "2026-09-10",
+          "to": "2026-10-01"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "bdb4fab450cecd43",
+      "source": "Kittleman Associates",
+      "title": "President and CEO",
+      "organization": "Viability, Inc.",
+      "changes": {
+        "organization": {
+          "from": "Mid-Ohio Food Collective",
+          "to": "Viability, Inc."
+        },
+        "location": {
+          "from": "Grove City, OH, United States",
+          "to": "Springfield, MA, United States"
+        },
+        "url": {
+          "from": "https://www.kittlemansearch.com/opportunities/president-ceo-mid-ohio-food-collective",
+          "to": "https://www.kittlemansearch.com/opportunities/president-ceo-viability"
+        },
+        "posted_date": {
+          "from": "2026-09-10",
+          "to": "2026-09-16"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "closed",
+      "job_id": "9cd60f16b8fc3386",
+      "source": "Kittleman Associates",
+      "title": "Executive Director",
+      "organization": "Center for Law and Education"
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "d8edd61cf9f2c8a8",
+      "source": "WittKieffer",
+      "title": "President and Chief Operating Officer Duke Health Cary Hospital Cary, North Carolina",
+      "organization": "United States Duke Health seeks a visionary healthcare executive with a proven record of operational excellence and innovation to serve as President & Chief Operating Officer of Duke Health Cary Hospital. This is a rare opportunity to lead the development, activation, and long-term success of Duke Health’s newest hospital campus, helping shape the future of care delivery […] More Info",
+      "changes": {
+        "location": {
+          "from": "Norwich, New York",
+          "to": "Dean, UK"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "dc33d30ecc1362e5",
+      "source": "NPAG",
+      "title": "Executive Director",
+      "organization": "Climate Resilience Funder Collaborative",
+      "changes": {
+        "organization": {
+          "from": "Sobrato Early Academic Language (SEAL)",
+          "to": "Climate Resilience Funder Collaborative"
+        },
+        "location": {
+          "from": "Remote (within U.S., California preferred)",
+          "to": "Remote"
+        },
+        "url": {
+          "from": "https://www.npag.com/seal-ed",
+          "to": "https://www.npag.com/crfc-ed"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "dc33d30ecc1362e5",
+      "source": "NPAG",
+      "title": "Executive Director",
+      "organization": "HealthQ",
+      "changes": {
+        "organization": {
+          "from": "Sobrato Early Academic Language (SEAL)",
+          "to": "HealthQ"
+        },
+        "location": {
+          "from": "Remote (within U.S., California preferred)",
+          "to": "Location not listed"
+        },
+        "url": {
+          "from": "https://www.npag.com/seal-ed",
+          "to": "https://www.npag.com/hq-ed"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "667625faad058369",
+      "source": "Development Guild",
+      "title": "Executive Director",
+      "organization": "The American Museum of Fly Fishing",
+      "changes": {
+        "organization": {
+          "from": "Mindhaven",
+          "to": "The American Museum of Fly Fishing"
+        },
+        "url": {
+          "from": "https://www.developmentguild.com/current-searches/executive-director-at-mindhaven/",
+          "to": "https://www.developmentguild.com/current-searches/executive-director-at-american-museum-of-fly-fishing/"
+        },
+        "compensation_text": {
+          "from": "anticipated salary range for this position is $170,000 – $180,000. Mindhaven may consider compensation above this range based on a candidate’s experience and qualifications. Candidates whose salary expecta",
+          "to": "Compensation and Work Arrangement The salary range for this position is $155,000–$180,000, commensurate with experience. The Museum also offers generous benefits. Details are available upon request. AMFF strongly prefers a Manche"
+        },
+        "compensation_min": {
+          "from": 170000,
+          "to": 155000
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "5595f6e9c40fb8a3",
+      "source": "Sandler Search",
+      "title": "President & Chief Executive Officer",
+      "organization": "Better Business Bureau of Metropolitan New York, Inc.",
+      "changes": {
+        "organization": {
+          "from": "Laurel House, Inc.",
+          "to": "Better Business Bureau of Metropolitan New York, Inc."
+        },
+        "location": {
+          "from": "Stamford, CT",
+          "to": "New York City, Long Island, and the Mid-Hudson Region"
+        },
+        "url": {
+          "from": "https://sandlersearch.org/job/president-chief-executive-officer-3/",
+          "to": "https://sandlersearch.org/job/president-chief-executive-officer-bbb/"
+        },
+        "compensation_text": {
+          "from": "COMPENSATION: Salary range is $185,000 to $205,000, commensurate with experience, with bonus opportunity. TO APPLY: Please submit a resume and thoughtful cover letter in confidence here . La",
+          "to": "COMPENSATION: The base salary is $280,000 – $330,000, commensurate with experience, plus a discretionary annual bonus based on achievement of strategic objectives. TO APPLY: Please submit a re"
+        },
+        "compensation_min": {
+          "from": 185000,
+          "to": 280000
+        },
+        "compensation_max": {
+          "from": 205000,
+          "to": 330000
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "ad852aae8f10f876",
+      "source": "McCormack + Kristel",
+      "title": "Chief Executive Officer",
+      "organization": "Aids Foundation Chicago President And Ceo",
+      "changes": {
+        "organization": {
+          "from": "Independent Film And Television Alliance President And Ceo",
+          "to": "Aids Foundation Chicago President And Ceo"
+        },
+        "url": {
+          "from": "https://www.mccormackkristel.com/current-searches/independent-film-and-television-alliance-president-and-ceo",
+          "to": "https://www.mccormackkristel.com/current-searches/aids-foundation-chicago-president-and-ceo"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "ad852aae8f10f876",
+      "source": "McCormack + Kristel",
+      "title": "Chief Executive Officer",
+      "organization": "Resource Center Ceo",
+      "changes": {
+        "organization": {
+          "from": "Independent Film And Television Alliance President And Ceo",
+          "to": "Resource Center Ceo"
+        },
+        "url": {
+          "from": "https://www.mccormackkristel.com/current-searches/independent-film-and-television-alliance-president-and-ceo",
+          "to": "https://www.mccormackkristel.com/current-searches/resource-center-ceo"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "d064407ce2739769",
+      "source": "Arts Consulting Group",
+      "title": "Executive Director",
+      "organization": "Music Conservatory Westchester",
+      "changes": {
+        "organization": {
+          "from": "Heidi Duckler Dance",
+          "to": "Music Conservatory Westchester"
+        },
+        "url": {
+          "from": "https://artsconsulting.com/opensearches/heidi-duckler-dance-seeks-executive-director/",
+          "to": "https://artsconsulting.com/opensearches/music-conservatory-of-westchester-seeks-executive-director/"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "d064407ce2739769",
+      "source": "Arts Consulting Group",
+      "title": "Executive Director",
+      "organization": "Pittsburgh Ballet Theatre",
+      "changes": {
+        "organization": {
+          "from": "Heidi Duckler Dance",
+          "to": "Pittsburgh Ballet Theatre"
+        },
+        "url": {
+          "from": "https://artsconsulting.com/opensearches/heidi-duckler-dance-seeks-executive-director/",
+          "to": "https://artsconsulting.com/opensearches/pittsburgh-ballet-theatre-seeks-executive-director/"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "reopened",
+      "job_id": "960b70cdf38a6974",
+      "source": "FaithSearch Partners",
+      "title": "President",
+      "organization": "Organization confidential"
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "960b70cdf38a6974",
+      "source": "FaithSearch Partners",
+      "title": "President",
+      "organization": "Organization confidential",
+      "changes": {
+        "status": {
+          "from": "closed",
+          "to": "open"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "reopened",
+      "job_id": "4453eccfdc3fa3a3",
+      "source": "FaithSearch Partners",
+      "title": "CEO",
+      "organization": "Hope Rises International"
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "4453eccfdc3fa3a3",
+      "source": "FaithSearch Partners",
+      "title": "CEO",
+      "organization": "Hope Rises International",
+      "changes": {
+        "status": {
+          "from": "closed",
+          "to": "open"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "reopened",
+      "job_id": "d096dd70724b642b",
+      "source": "FaithSearch Partners",
+      "title": "Executive Director",
+      "organization": "California Senior Living Ministry"
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "d096dd70724b642b",
+      "source": "FaithSearch Partners",
+      "title": "Executive Director",
+      "organization": "California Senior Living Ministry",
+      "changes": {
+        "status": {
+          "from": "closed",
+          "to": "open"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "ca340b99b6a51a5b",
+      "source": "Academic Search",
+      "title": "Executive Director, Human Resources and Organizational Development",
+      "organization": "Monroe Community College",
+      "changes": {
+        "url": {
+          "from": "https://www.academicsearch.org/wp-content/uploads/formidable/8/ASI-Monroe-Community-College-ED-HR-Profile-V2p2ADA.pdf",
+          "to": "https://www.academicsearch.org/wp-content/uploads/formidable/8/ASI-Monroe-Community-College-ED-HR-Profile-V2p2ADA-1.pdf"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "d8fd633139f36e90",
+      "source": "AGB Search",
+      "title": "President",
+      "organization": "The University of Tampa",
+      "changes": {
+        "organization": {
+          "from": "Quinsigamond Community College",
+          "to": "The University of Tampa"
+        },
+        "location": {
+          "from": "Massachusetts",
+          "to": "Florida"
+        },
+        "url": {
+          "from": "https://www.agbsearch.com/searches/president-quinsigamond-community-college",
+          "to": "https://www.agbsearch.com/searches/president-the-university-of-tampa"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "781dce5164d4ab71",
+      "source": "Carney Sandoe",
+      "title": "Head of School",
+      "organization": "Brunswick School",
+      "changes": {
+        "organization": {
+          "from": "Wilson Hall",
+          "to": "Brunswick School"
+        },
+        "location": {
+          "from": "SC – Sumter",
+          "to": "CT – Greenwich"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "781dce5164d4ab71",
+      "source": "Carney Sandoe",
+      "title": "Head of School",
+      "organization": "Groton School",
+      "changes": {
+        "organization": {
+          "from": "Wilson Hall",
+          "to": "Groton School"
+        },
+        "location": {
+          "from": "SC – Sumter",
+          "to": "MA – Groton"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "781dce5164d4ab71",
+      "source": "Carney Sandoe",
+      "title": "Head of School",
+      "organization": "Learning Prep School",
+      "changes": {
+        "organization": {
+          "from": "Wilson Hall",
+          "to": "Learning Prep School"
+        },
+        "location": {
+          "from": "SC – Sumter",
+          "to": "MA – West Newton"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "781dce5164d4ab71",
+      "source": "Carney Sandoe",
+      "title": "Head of School",
+      "organization": "Polytechnic School",
+      "changes": {
+        "organization": {
+          "from": "Wilson Hall",
+          "to": "Polytechnic School"
+        },
+        "location": {
+          "from": "SC – Sumter",
+          "to": "CA – Pasadena"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "781dce5164d4ab71",
+      "source": "Carney Sandoe",
+      "title": "Head of School",
+      "organization": "Putnam Indian Field School",
+      "changes": {
+        "organization": {
+          "from": "Wilson Hall",
+          "to": "Putnam Indian Field School"
+        },
+        "location": {
+          "from": "SC – Sumter",
+          "to": "CT – Greenwich"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "781dce5164d4ab71",
+      "source": "Carney Sandoe",
+      "title": "Head of School",
+      "organization": "Sinai Akiba Academy",
+      "changes": {
+        "organization": {
+          "from": "Wilson Hall",
+          "to": "Sinai Akiba Academy"
+        },
+        "location": {
+          "from": "SC – Sumter",
+          "to": "CA – Los Angeles"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "781dce5164d4ab71",
+      "source": "Carney Sandoe",
+      "title": "Head of School",
+      "organization": "St. Margaret's Episcopal School",
+      "changes": {
+        "organization": {
+          "from": "Wilson Hall",
+          "to": "St. Margaret's Episcopal School"
+        },
+        "location": {
+          "from": "SC – Sumter",
+          "to": "CA – San Juan Capistrano"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "781dce5164d4ab71",
+      "source": "Carney Sandoe",
+      "title": "Head of School",
+      "organization": "The International School of San Francisco",
+      "changes": {
+        "organization": {
+          "from": "Wilson Hall",
+          "to": "The International School of San Francisco"
+        },
+        "location": {
+          "from": "SC – Sumter",
+          "to": "CA – San Francisco"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "781dce5164d4ab71",
+      "source": "Carney Sandoe",
+      "title": "Head of School",
+      "organization": "The Wesley School",
+      "changes": {
+        "organization": {
+          "from": "Wilson Hall",
+          "to": "The Wesley School"
+        },
+        "location": {
+          "from": "SC – Sumter",
+          "to": "CA – North Hollywood"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "781dce5164d4ab71",
+      "source": "Carney Sandoe",
+      "title": "Head of School",
+      "organization": "The Willows Community School",
+      "changes": {
+        "organization": {
+          "from": "Wilson Hall",
+          "to": "The Willows Community School"
+        },
+        "location": {
+          "from": "SC – Sumter",
+          "to": "CA – Culver City"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "updated",
+      "job_id": "781dce5164d4ab71",
+      "source": "Carney Sandoe",
+      "title": "Head of School",
+      "organization": "Weber School",
+      "changes": {
+        "organization": {
+          "from": "Wilson Hall",
+          "to": "Weber School"
+        },
+        "location": {
+          "from": "SC – Sumter",
+          "to": "GA – Atlanta"
+        }
+      }
+    },
+    {
+      "at": "2026-12-12T03:26:49.109025+00:00",
+      "type": "closed",
+      "job_id": "8082035df4b2b347",
+      "source": "Carney Sandoe",
+      "title": "Head of School",
+      "organization": "St. Albans School"
     }
   ]
 }
